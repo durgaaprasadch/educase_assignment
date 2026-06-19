@@ -1,0 +1,41 @@
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.landing-content-wrap {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 40px 20px;
+  justify-content: flex-end;
+}
+
+.landing-text-block {
+  margin-bottom: 30px;
+}
+
+.landing-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+  text-align: left;
+  line-height: 1.25;
+}
+
+.landing-subtitle {
+  font-size: 18px;
+  line-height: 1.45;
+  color: var(--text-grey);
+  text-align: left;
+  max-width: 95%;
+}
+
+.landing-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}

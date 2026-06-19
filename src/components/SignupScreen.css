@@ -1,0 +1,68 @@
+.signup-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.signup-content-wrap {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 40px 20px;
+}
+
+.signup-header {
+  margin-bottom: 30px;
+}
+
+.signup-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-align: left;
+  line-height: 1.25;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Premium Placeholder handling - only shows when input has focus to prevent label overlap */
+.signup-form input::placeholder {
+  color: transparent;
+  transition: color 0.15s ease;
+}
+
+.signup-form input:focus::placeholder {
+  color: var(--text-light-grey);
+}
+
+.required-star {
+  color: #dd4a3d;
+  margin-left: 2px;
+}
+
+.signup-error-msg {
+  background-color: #fee2e2;
+  border: 1px solid #fca5a5;
+  color: #b91c1c;
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  text-align: left;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.signup-actions {
+  margin-top: 10px;
+}
+
+.signup-footer {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-grey);
+}

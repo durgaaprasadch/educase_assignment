@@ -1,0 +1,111 @@
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #f7f8f9;
+}
+
+/* Header bar styling */
+.profile-header {
+  height: 60px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+  user-select: none;
+}
+
+.profile-header-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.profile-content-wrap {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 28px 20px;
+}
+
+/* User avatar and info grid */
+.user-info-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 76px;
+  height: 76px;
+}
+
+.user-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #e5e7eb;
+  background-color: #e5e7eb;
+}
+
+.avatar-edit-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.avatar-edit-btn:hover {
+  transform: scale(1.1);
+  background-color: var(--primary-hover);
+}
+
+.user-text-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.user-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.user-email {
+  font-size: 13px;
+  color: var(--text-grey);
+}
+
+/* Description paragraph */
+.profile-description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-dark);
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+/* Dashed divider line */
+.profile-dashed-line {
+  border-bottom: 1.5px dashed #cbcbcb;
+  width: 100%;
+}
